@@ -272,7 +272,10 @@
 .hero__silver-field {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, #dad9e0 0%, #c1c6d4 26%, var(--floor) 58%, #7d90ab 100%);
+  /* Reveal more scenery on the silver side only; the opaque SVG curve
+     above retains its original color and shared model-specific opacity. */
+  opacity: 0.82;
+  background: linear-gradient(180deg, #e0dfe5 0%, #c8cdd9 26%, var(--floor) 58%, #7d90ab 100%);
 }
 
 .hero__curve {
