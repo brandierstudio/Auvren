@@ -1,0 +1,10 @@
+AUVREN — Environmental Realism Upgrade
+
+1. Extract this ZIP.
+2. Open your EXISTING AUVREN project in Google AI Studio. Do not start a new project.
+3. Attach MASTER_PROMPT.txt, references/preview/01_final_environment_direction.png and the six references/current images. If attachment limits apply, prioritize the prompt, current images and final preview; provide environment references when implementing backgrounds and original motion reference only if needed. Do not upload the reference images as production website assets.
+4. Paste this command:
+
+Execute the attached MASTER_PROMPT.txt as the authoritative targeted upgrade specification for my existing AUVREN project. Inspect the current code and actual assets before editing. Use the current screenshots as the source of truth for layout and vehicle identity and the final concept board only for subtle environment layering. Preserve all working features. Implement and verify the phases in order. Do not rebuild the website or invent assets. Report actual changes and test results.
+
+Package contains: complete upgrade specification with code patterns, a static generated five-model concept board, five cropped current hero screenshots and one BODY screenshot, three environment references, an original video and cropped frame sheet. No production 3D models, source repository, or finished website are included. The reference board is not a pixel-perfect approved render; retain current typography/layout, and tune environment opacity until original silver and accent layers dominate. Actual rendering, animation and integration require the existing project and available assets.

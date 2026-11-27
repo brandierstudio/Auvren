@@ -1,0 +1,6 @@
+{
+  "name": "AUVREN — Electric Mobility Concept Showroom",
+  "description": "Interactive cinematic showroom exploring five original AUVREN electric concept vehicles across range, battery, exterior lighting, and interior architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

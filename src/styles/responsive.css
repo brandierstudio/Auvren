@@ -1,0 +1,641 @@
+/* =========================================================
+   TABLET (768px – 1080px)
+   ========================================================= */
+@media (max-width: 1080px) {
+  .top-chrome__inner {
+    padding: 0 20px;
+    gap: 14px;
+  }
+
+  .brand-cluster {
+    margin-left: -20px;
+  }
+
+  .top-chrome__nav {
+    gap: 6px;
+  }
+
+  .top-chrome__link {
+    padding: 0 6px;
+    padding-left: calc(6px + 0.18em);
+    font-size: 10px;
+    letter-spacing: 0.18em;
+  }
+
+  .range__layout {
+    padding-left: clamp(24px, 11vw, 120px);
+    grid-template-columns: minmax(220px, 40%) minmax(280px, 60%);
+  }
+
+  .range__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .battery__layout {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 24px;
+    padding-inline: var(--gutter);
+  }
+
+  .battery__copy-col {
+    padding-left: 0;
+  }
+
+  .battery__car-col {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+
+  .battery__nose-wrap {
+    margin-right: 0;
+    width: min(76vw, 540px);
+  }
+
+  .interior-modal__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .launch__telemetry {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .launch__selector-divider {
+    display: none;
+  }
+}
+
+/* =========================================================
+   MOBILE 9:16 PORTRAIT (<= 767px)
+   Zero-crop vehicle presentation across ALL 6 scenes +
+   Open Frameless Reference Top Bar & Slim Bottom Strip
+   ========================================================= */
+@media (max-width: 767px) {
+  :root {
+    --header-h: 58px;
+  }
+
+  .top-chrome__inner {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .brand-cluster {
+    margin-left: -12px;
+  }
+
+  .brand-cluster__bar-btn {
+    width: 48px;
+    height: 40px;
+    padding: 0 8px 0 10px;
+  }
+
+  .brand-cluster__bar-btn:hover {
+    width: 52px;
+  }
+
+  .sound-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Move 6-link row to clean slim bottom navigation strip on 9:16 mobile */
+  .top-chrome__nav {
+    display: none;
+  }
+
+  .top-chrome__mobile-model {
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 34px;
+    padding: 0 12px;
+    padding-left: calc(12px + 0.22em);
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .stage--dark .top-chrome__mobile-model {
+    color: #ffffff;
+  }
+
+  /* Clean Slim Bottom Showroom Strip (46px high, edge-to-edge subtle translucency) */
+  .mobile-dock {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 45;
+    padding: 0 6px env(safe-area-inset-bottom, 0px);
+    background: rgba(250, 250, 248, 0.84);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border-top: 1px solid rgba(25, 27, 32, 0.08);
+    transition: background-color 280ms var(--ease-ui), border-color 280ms var(--ease-ui);
+  }
+
+  .stage--dark .mobile-dock {
+    background: rgba(10, 12, 16, 0.84);
+    border-top-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .mobile-dock__bar {
+    height: 46px;
+    max-width: 480px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .mobile-dock__btn {
+    position: relative;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: rgba(25, 27, 32, 0.56);
+    font-family: var(--font-display);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 2px;
+    cursor: pointer;
+    transition: color 180ms var(--ease-ui);
+  }
+
+  .mobile-dock__btn::after {
+    content: '';
+    position: absolute;
+    left: 22%;
+    right: 22%;
+    bottom: 6px;
+    height: 1.5px;
+    background: currentColor;
+    transform: scaleX(0);
+    transition: transform 220ms var(--ease-arrival);
+  }
+
+  .mobile-dock__btn--active {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .mobile-dock__btn--active::after {
+    transform: scaleX(1);
+  }
+
+  .stage--dark .mobile-dock__btn {
+    color: rgba(245, 245, 243, 0.54);
+  }
+
+  .stage--dark .mobile-dock__btn--active {
+    color: #ffffff;
+  }
+
+  /* Discreet concept notice tucked cleanly above the slim bottom bar */
+  .concept-notice {
+    display: block;
+    bottom: calc(50px + env(safe-area-inset-bottom, 0px));
+    font-size: 9px;
+    letter-spacing: 0.04em;
+    opacity: 0.58;
+    pointer-events: none;
+  }
+
+  /* ---- 9:16 MOBILE HERO: Full uncropped car + downward translucent pedestal ---- */
+  .scene-hero {
+    min-height: 100svh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: calc(var(--header-h) + 12px) 16px calc(76px + env(safe-area-inset-bottom, 0px));
+    overflow: clip;
+  }
+
+  .hero__word-wrap {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    margin-top: 6px;
+    margin-bottom: -8vw;
+  }
+
+  .hero__word {
+    font-size: clamp(56px, 21vw, 108px);
+    letter-spacing: 0.14em;
+    padding-left: 0.14em;
+  }
+
+  .hero__car-anchor {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    width: 71%;
+    max-width: 288px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .hero__plinth {
+    width: 132%;
+    height: 52%;
+    bottom: -16.5%;
+  }
+
+  .hero__plinth-skirt {
+    height: 195%;
+  }
+
+  .hero__bottom {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 10px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+
+  .hero__caption {
+    font-size: 9.5px;
+    line-height: 1.8;
+    letter-spacing: 0.18em;
+    max-width: 100%;
+  }
+
+  .hero__cta-group {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .hero__ignite.liquid-glass-btn {
+    min-height: 44px;
+    padding: 10px 15px;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    gap: 7px;
+  }
+
+  .hero__start.liquid-glass-btn {
+    min-height: 44px;
+    padding: 10px 18px;
+    padding-left: calc(18px + 0.1em);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    gap: 8px;
+  }
+
+  /* ---- 9:16 MOBILE RANGE: Full uncropped car displayed cleanly above range metrics ---- */
+  .scene-range {
+    overflow: visible;
+  }
+
+  .range__car-slot {
+    display: none;
+  }
+
+  .range__mobile-car {
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 2px;
+    padding: 2px 4px 10px;
+  }
+
+  .range__mobile-car-shadow {
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    bottom: 9px;
+    height: 8.5%;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(24, 30, 42, 0.18) 0%, rgba(24, 30, 42, 0) 74%);
+    filter: blur(6px);
+  }
+
+  .range__layout {
+    padding: calc(var(--header-h) + 12px) 16px calc(80px + env(safe-area-inset-bottom, 0px));
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  .range__info {
+    max-width: 100%;
+  }
+
+  .range__metric {
+    font-size: clamp(42px, 12.5vw, 58px);
+  }
+
+  .range__cards {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding-bottom: 6px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .route-card {
+    flex: 0 0 242px;
+    scroll-snap-align: start;
+  }
+
+  /* ---- 9:16 MOBILE BATTERY: 100% uncropped left-facing vehicle, ZERO right-edge cut ---- */
+  .scene-battery {
+    overflow: visible;
+  }
+
+  .battery__layout {
+    grid-template-columns: 1fr;
+    padding: calc(var(--header-h) + 14px) 16px calc(82px + env(safe-area-inset-bottom, 0px));
+    gap: 20px;
+  }
+
+  .battery__copy-col {
+    padding: 0;
+  }
+
+  .battery__car-col {
+    justify-content: center;
+    padding-top: 6px;
+  }
+
+  .battery__nose-wrap {
+    width: 100%;
+    max-width: 440px;
+    margin-right: 0;
+    transform: none;
+    padding-inline: 2px;
+  }
+
+  .battery__hotspot {
+    left: 6%;
+    top: 8%;
+  }
+
+  /* ---- 9:16 MOBILE BODY: 100% uncropped symmetrical exterior reveal ---- */
+  .scene-body {
+    padding: calc(var(--header-h) + 16px) 14px calc(78px + env(safe-area-inset-bottom, 0px));
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .body__kicker {
+    font-size: 9.5px;
+    letter-spacing: 0.22em;
+  }
+
+  .body__title {
+    font-size: 16px;
+    letter-spacing: 0.24em;
+    padding-left: 0.24em;
+  }
+
+  .body__stage {
+    width: 100%;
+    height: min(44vh, calc((100vw - 28px) * 768 / 1376));
+    margin-block: 0;
+  }
+
+  .body__caption {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    padding-left: 0.18em;
+  }
+
+  /* ---- 9:16 MOBILE INTERIOR: 100% uncropped roofless top-down cabin ---- */
+  .scene-interior {
+    padding: calc(var(--header-h) + 16px) 14px calc(76px + env(safe-area-inset-bottom, 0px));
+    justify-content: space-between;
+    gap: 14px;
+    overflow: visible;
+  }
+
+  .interior__kicker {
+    font-size: 9.5px;
+    letter-spacing: 0.2em;
+  }
+
+  .interior__title {
+    font-size: 17px;
+    letter-spacing: 0.24em;
+    padding-left: 0.24em;
+  }
+
+  .interior__sub {
+    font-size: 12.5px;
+  }
+
+  .interior__cabin-wrap {
+    width: 100%;
+    max-width: 460px;
+    max-height: 44vh;
+    margin: 0 auto;
+    overflow: visible;
+  }
+
+  /* ---- 9:16 MOBILE LAUNCH: Full circular turntable showroom stage + frosted floor console ---- */
+  .scene-launch {
+    overflow-x: clip;
+    overflow-y: visible;
+    justify-content: flex-start;
+    padding: calc(var(--header-h) + 6px) 0 calc(84px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(180deg, #b5b7ba 0%, #c6c7c9 36%, #94979c 62%, #686b71 100%);
+  }
+
+  .launch__stage-viewport {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(275px, 44svh, 390px);
+    flex-shrink: 0;
+    overflow: hidden;
+    margin-bottom: -14px;
+  }
+
+  .launch__stage-canvas {
+    top: 50%;
+    width: 162%;
+    max-width: 720px;
+  }
+
+  .launch__floor-scrim {
+    height: 24%;
+  }
+
+  .launch__hud {
+    min-height: 0;
+    padding: 0 14px;
+    gap: 12px;
+    justify-content: flex-start;
+  }
+
+  .launch__header {
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .launch__title {
+    font-size: 26px;
+    letter-spacing: 0.2em;
+    padding-left: 0.2em;
+  }
+
+  .launch__subtitle {
+    font-size: 12px;
+  }
+
+  .launch__console {
+    padding: 13px 14px 15px;
+    border-radius: 18px;
+    gap: 10px;
+  }
+
+  .launch__telemetry {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 0;
+    padding-bottom: 10px;
+  }
+
+  .launch__metric {
+    padding: 4px 8px;
+  }
+
+  .launch__metric + .launch__metric::before {
+    display: none;
+  }
+
+  .launch__selectors {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .launch__selector-divider {
+    display: none;
+  }
+
+  .launch__pass {
+    padding: 11px 13px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .launch__actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .launch__btn-primary,
+  .launch__btn-secondary {
+    width: 100%;
+  }
+}
+
+/* Very narrow mobile (320px–360px) */
+@media (max-width: 360px) {
+  .hero__word {
+    font-size: 18.5vw;
+    letter-spacing: 0.1em;
+    padding-left: 0.1em;
+  }
+
+  .hero__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero__caption {
+    max-width: 100%;
+  }
+
+  .mobile-dock__btn {
+    font-size: 8px;
+    letter-spacing: 0.04em;
+  }
+
+  .battery__gauge-row {
+    gap: 10px;
+  }
+
+  .launch__telemetry {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Short landscape viewports */
+@media (max-height: 540px) and (orientation: landscape) {
+  .scene {
+    overflow: visible;
+  }
+
+  .hero__word-wrap {
+    top: 15%;
+  }
+
+  .hero__car-anchor {
+    top: 56%;
+    width: 40vw;
+  }
+
+  .hero__bottom {
+    bottom: 24px;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION — retain every state and control cleanly
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .interior__cabin-rise {
+    animation: none !important;
+    transform: translateY(0) !important;
+    opacity: 1 !important;
+  }
+
+  .hero-env__img,
+  .hero-env__atmo,
+  .hero-env__atmo *,
+  .hero-env-front,
+  .hero-env-front * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .hero-env-front__drift {
+    display: none !important;
+  }
+}

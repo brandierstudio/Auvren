@@ -1,0 +1,295 @@
+AUVREN — CINEMATIC ELECTRIC MOBILITY EXPERIENCE
+BRANDIER STUDIO | REFERENCE-FIRST MASTER IMPLEMENTATION PROMPT | v1.0
+
+01 / ROLE, MISSION, EXECUTION CONTRACT
+You are a senior creative frontend engineer, automotive art director, motion designer, and QA engineer. Build an original fictional premium EV showroom called AUVREN. The supplied 21.4-second automotive website presentation is the authoritative reference for composition, sequence, and motion grammar. Recreate the experience faithfully at the level of layout, product staging, proportional hierarchy, and transitions, but do not reuse the original manufacturer's logo, names, car designs, copy, source code, or production images. AUVREN has five original cars. Do not redesign the experience into a generic dealership template.
+
+Deliver a working browser website, not an explanatory article, screenshot, or noninteractive video. Use the brand and product decisions below without requesting repeated approval. Inspect the actual project and reference attachments before implementation. This is a new standalone project unless the user supplies a specific existing project. Do not alter any other Brandier Studio project or deployment. First create a reference-to-scene inventory, then the asset ledger, then implement. The production website is full-bleed: the actual website viewport inside the video is the reference, not its surrounding presentation. Never place the site inside a floating monitor/card/mockup. No outer colored backdrop, outer drop shadow, rounded presentation frame, device chrome, or video-as-website. The internal blue-grey/lime curved composition IS part of the website and must remain.
+
+Primary goal: visitors explore the five concept cars, experience their design and simulated range/charging, and reach the launch/interest section. Secondary goal: demonstrate premium cinematic frontend craft for the Brandier Studio portfolio. All vehicles, figures, routes and launch copy are fictional concept demonstrations, not real commercial claims. The name and mark are working creative concepts, not trademark-cleared. Add a discreet visible 'Fictional concept • Illustrative specifications' label; keep it legible and unobtrusive. No real orders, pricing promises, actual charging availability or collection of contact information without a verified backend.
+
+02 / OBSERVED REFERENCE, DESIGN BOUNDARIES
+Source metadata verified: 640 x 640 video, 30 fps, 642 frames, 21.4 seconds. Internal viewport approximately 16:9 (around x=63..578, y=175..467 in the 640-square recording). Sampled contact sheets at half-second intervals and denser frames around major transitions. The accompanying cropped sheet removes most of the outer presentation. The reference does not establish original framework, interaction triggers, whether vehicles are live 3D, mobile implementation, or full Launch/Interior behavior. Timings below describe video observations, not an obligation to force a 21-second auto-play website.
+
+Observed timeline:
+0.0–1.6: narrow white left rail with five vertically arranged car thumbnails and selected ring; closes to a small rounded white menu/brand tab. Main scene stays visible.
+1.6–3.2: thin oversized four-letter model word behind a front three-quarter EV, large lime curved region from the upper right, cool blue-grey floor/left field, pale top gradient, realistic floor shadow, widely tracked bottom-left caption and Start arrow at bottom right. Six spaced nav labels across the top.
+3.25–4.25: model word slides/fades, car smoothly shrinks and moves toward/partly beyond the left edge; curved field changes into a mostly white scene. Range text occupies left-center; route map emerges on right.
+4.25–8.5: large range number, subtle geography, lime route stroke, named stops and route cards. Different route configurations appear and the active card changes.
+8.5–9.5: map and range copy leave; white region becomes a broad smooth downward bowl curve against the cool floor. New copy left, battery icon and power in center, large cropped nose of the same vehicle at right.
+9.5–13.9: battery fills and counters change; a small black/lime-edged circular hotspot appears near the vehicle. The camera is a controlled frontal close-up, not an arbitrary new vehicle.
+13.9–14.5: circular black aperture expands from the hotspot until it covers the whole website viewport. The white top-left menu tab survives. No outer page transition.
+14.5–19.8: near-black automotive front reveal; subtle symmetrical lamps become bright and sharply defined. Small widely tracked text above/below. Navigation returns/brightens; no neon effects or decorative particle overload.
+19.8–21.4: headlight groups separate slightly, headline changes to interior messaging, roofless top-down/oblique cabin rises from lower edge. Show Interior control appears. Video ends before the control is demonstrated.
+
+Preserve this exact scene order and signature composition. Adapt rather than copy the original protected identity. User-triggered motion, responsive layouts, final Launch screen and additional cabin detail are proposed design decisions because the source does not show them. Avoid adding a conventional long card grid, testimonials, pricing table, stock car dealership banners, glassmorphism everywhere, or unrelated sections. No autoplay music. No visual assets from the reference video embedded into production pages.
+
+03 / ORIGINAL BRAND SYSTEM AND PRODUCT DIRECTION
+Brand: AUVREN. Wordmark uppercase, airy geometric sans, balanced letter spacing. Symbol: angular open A with two sloping lines, horizontal bridge and small inner peak; simple monochrome, no enclosing VW-like circle. Tagline: BEYOND THE EXPECTED. Logo should work in black/white at 20–32px. Use original SVG paths for the mark, not an image of another logo.
+
+Five concept vehicles; lock each design across all camera angles, light states and scene assets. The main model is LUMA. Keep reference-like warm/lime car contrast against a cool studio. Vehicle bodies must not be recognizable copies of existing manufacturers.
+LUMA | Electric MPV | citrus lime #DCE74D lower body, satin silver #D6D4DB upper | original 6-seat airy cabin, long wheelbase, rounded rectangular body, slightly tapered front, continuous short split-wing lamp modules, floating silver roof, black panoramic glass band, original six-spoke aero wheels. Smooth flush handles, no grille/logo copied from source. Concept range 440–590 km; motor 260 kW; illustrative 10–80% charging in 28 minutes.
+VELO | Electric sports coupe | crimson #8C2637 | low two-door body, short rear deck, sculpted shoulders, narrow twin blade lamps, dark forged wheels, two-seat cabin. 390–510 km; 320 kW; 24 min demo.
+TERA | Electric SUV | olive metallic #71765C | tall muscular stance, squared wheel openings, horizontal twin-section headlights, dark glass roof, five-seat cabin. 430–570 km; 290 kW; 31 min demo.
+NOVA | Compact urban EV | lavender #A599C6 | compact five-door hatch, rounded silhouette, segmented corner lights, small aero wheels, four-seat cabin. 300–420 km; 125 kW; 26 min demo.
+AERO | Electric sedan | copper red #AE5846 | long fastback silhouette, low drag nose, elegant thin lamps, large disc-style wheels, five-seat cabin. 480–630 km; 280 kW; 27 min demo.
+All numeric specifications above are invented for the demo. Do not silently reinterpret motor kW as charging power. Charge time is a compressed illustrative simulation, not a real charging forecast. No official test-cycle claim. No actual engineering or safety certifications. Create cohesive lamp signatures and shared trim details so the lineup looks like one manufacturer without duplicating identical car bodies.
+
+04 / DESIGN TOKENS AND RESPONSIVE COMPOSITION
+Approximate reference-inspired tokens, selected as creative defaults:
+--floor: #92A3BB; --sky: #D6D4DB; --lime: #DCE74D; --paper: #FCFCF8; --ink: #191B20; --dark: #080808; --muted: #69717D. For LUMA use lime as the large internal curved region. Other cars use a lighter coordinated tint for the large shape and their model accent for routes/controls (adjust contrast independently); never let the cabin/hero car disappear against its background.
+Typography: modern geometric sans with an authentic light weight (200 or 300 if actually available) for the huge name; regular 400–500 for body; no fake thin strokes. Use licensed locally available font or system fallback; do not rely on a paid font/API. Desktop heading roughly 19–22vw, font-size constrained by viewport and long/short aspect ratios; four letters spaced wide across the top-middle behind vehicle. Nav labels 10–12px with letter spacing .22em, visually compact, 44px min targets. Desktop caption line spacing generous, uppercase, tracking .28–.45em. Range/power headline 60–100px depending on viewport. Dark reveal: legible but restrained; text should not be invisible. Never make clickable text low contrast just to match a video.
+Desktop stage: position relative; width 100%; min-height 100svh; use 100dvh carefully for actual stage height. No forced 16:9 letterboxing. For wide monitors adapt with percentage anchors and clamp sizes. Top chrome 7–10% of stage height; nav aligned horizontally across remaining width; left capsule fixed within scene. Hero word center x~50%, y~30%, vehicle center x~51%, y~55%, car width ~40–46% of viewport; ground contact around 69%; lime arc enters top x~46%, reaches right edge near y~86%. Caption lower-left x~11%, bottom~11%; Start lower-right x~80%, bottom~11%. Reference-derived ratios are starting points, not rigid pixels. Keep car visibly in front of text and ground shadow behind car.
+Range: small cropped car at x~0–9%, text starts x~14–17%, map spans right 55%, with cards under route. White/cream field, subtle left curved blue-grey wedge, not a rectangular two-column card UI. Battery: explanatory copy x~14%, center gauge/power x~50%, nose anchored right edge, broad white curve ending in a cool base. Dark: symmetric frontal headlights about x~36/64% in one aligned car scene; top text center, small bottom copy; interior rises from center-bottom. No unrelated decorative icons.
+Tablet: retain wide stage if space allows; shrink word/vehicle and reorganize card controls without overlapping. Mobile <= 767px: preserve the same visual story but portrait composition. Use compact top brand/menu plus horizontally scrollable labelled section nav or accessible menu; thumbnails in an accessible drawer (five options; no hover-only). Hero title around 20–24vw, car width 78–92%, keep headline behind it; caption and Start separated below. Range content before map with cards in a scrollable row; battery copy, gauge and cropped car stacked with deliberate curve; dark lamps remain aligned and cabin rises from bottom. Allow natural vertical overflow inside tall content sections; no global scroll hijack. Account for safe areas, on-screen keyboard, 320px width and landscape. Use min-height rather than clipping controls. Reduced motion must retain every feature and final state.
+
+05 / SCENE CONTENT AND FUNCTIONAL CONTRACT
+Persistent navigation: model name (changes with active car), RANGE, BATTERY, BODY, INTERIOR, LAUNCH. Left capsule contains menu icon and AUVREN symbol. White vertical model rail opens/closes via button, outside tap or Escape. Selected thumbnail gets a thin accent ring and aria-pressed; label every car even if visually hidden. On selecting another car, preload its hero/thumb, update all specs/copy/accent/route data atomically, return to hero and close drawer. Use last-request-wins for rapid selection. Do not merely recolor LUMA and call it a different model. Logo returns to hero; current scene highlighted with a restrained line/dot. Browser back/forward and deep links should resolve valid model/scene, if implemented; not essential to force routing library.
+
+HERO: huge model name behind photoreal car. Caption 'THE NEXT / GENERATION / OF ELECTRIC MOBILITY' or model-specific equivalent. Start arrow leads to Range. No modal or account requirement. On entrance title and car settle smoothly; no mandatory intro. User controls remain available. Optional light parallax limited to 6–10px for pointer devices, no touch requirement.
+
+RANGE: title 'Electric range'; display current model's range and 'km • concept estimate'. Short copy 'Explore an illustrative electric journey.' Provide 2–3 original schematic routes (Coastal Loop, City Circuit, Highland Escape) with fictional stop names, distinct geometry and demo distances (e.g. 380, 240, 520 km); route may exceed range and include illustrated charging stops, clearly not real navigation. Show distance and stops on card with selected state. Clicking card changes SVG path, markers and copy. Start line draw once per selection, no forced auto-rotation while user interacts. CTA 'Battery & power' navigates next. No map SDK or live location permission. Use faint original schematic network, not stolen map tiles.
+
+BATTERY: left description of selected vehicle; middle battery gauge with percentage and simulated time, motor power as separate headline, button 'Start charging'. Begin at 10%; demo animates to 80% over 3.2s visual time, label simulated minutes from 0 to selected vehicle's concept 10–80% minutes. Allow replay and reset when leaving/changing car. When completed button becomes 'Replay charge'; additional hotspot labelled 'Reveal exterior' activates BODY (also available by top nav without charging). The reference shows an apparent 0–100% fill but 10–80% is a deliberate concept-demo adjustment; preserve visual rising gauge and smooth counters. No actual charging. Hotspot near nose of car, not random. Dark aperture must originate at the real hotspot location, or a sensible center if entering via nav.
+
+BODY: near-black frontal asset, two matching headlight states. Headline 'THE NEXT ERA / OF MOBILITY', caption 'SCULPTED BY LIGHT. BUILT AROUND YOU.' Lamps gradually brighten with realistic localized lighting; do not turn the whole page into a glow effect. Keep text readable. Add subtle underlined 'Explore interior' button near bottom. Lights can be revealed by user action or animate on scene entry; no blocking wait. Body-to-Interior moves paired lamps slightly outward/up if separate transparent lamps exist; otherwise use a controlled aligned composition dissolve without fake geometry.
+
+INTERIOR: 'INTERIOR / OF THE FUTURE' centered tracked title, cabin cutaway rises from bottom; use correct seating/trim for selected model. Button 'Show interior' expands same cabin into an accessible detail view (full-screen panel or inline expansion) with a close/back control. Cabin details from fictional design system only; no fabricated safety/tech claims. Include a view of actual cabin asset, not a car exterior with a filter. CTA 'Discover launch' leads to LAUNCH.
+
+LAUNCH (not shown in source; original extension): minimalist full-bleed stage, chosen car on a calm dark-to-cool studio background, 'A NEW WAY TO MOVE', model name, fictional concept label, and buttons 'Explore the lineup' (opens rail/returns hero) and 'View concept details' (inline model details). Optional 'Save interest' is local-only and explicitly labelled if used; no pretend order, pre-order, email signup success, payment or external data submission. Maintain same nav and motion grammar. Do not add features not necessary for a showroom demo.
+
+06 / STACK AND FILE CONTRACT
+Default new project: React + TypeScript + Vite, standard CSS (or existing CSS approach), native SVG, Web Animations API (WAAPI) and requestAnimationFrame. Prefer this for portable AI Studio/Codex-compatible static frontend. If repo already has a suitable React/Next.js/Vite setup, retain it and adapt this architecture; inspect package.json, scripts and installed versions first. GSAP optional ONLY if already available or necessary for complex coordinated timelines; one timeline owner per element, do not combine conflicting GSAP/CSS/WAAPI transforms. Real 3D not required by this reference. Use high-quality original renders with real DOM interaction, not a video pretending to be a website. If a verified GLB and renderer are available, optionally use real 3D for the same composition after performance testing, not a second parallel engine. No mandatory API keys, backend, paid map, AI API at runtime, WebGL dependency, or extra UI framework. Do not fetch unlicensed pictures from arbitrary remote URLs. Use relative/base-aware asset paths for static deployments.
+
+Suggested new-project modules (adapt names to repository; create actual files):
+src/App.tsx (shell, controller, model/scene state)
+src/data/vehicles.ts (typed model data and original scene copy)
+src/components/Navigation.tsx, ModelRail.tsx, VehicleImage.tsx
+src/scenes/Hero.tsx, Range.tsx, Battery.tsx, Body.tsx, Interior.tsx, Launch.tsx
+src/motion/controller.ts, sceneMotion.ts, useCharge.ts
+src/styles/tokens.css, layout.css, scenes.css, responsive.css
+src/assets/vehicles/ (verified generated assets imported by bundler)
+src/assets/brand/ (original SVG mark)
+src/assets/manifest.ts (real asset mapping, generated only after files exist)
+README.md (run/build/limitations and fictional concept notice)
+Optional tests with existing test tools. Use package manager matching lockfile. Do not invent missing imports, dependencies or deployment status.
+
+07 / TECHNICAL IMPLEMENTATION EXAMPLES
+The following are actual TypeScript/CSS/TSX patterns for the proposed React/Vite stack. Integrate and test them in the project; they are not a standalone full repository. Use actual asset imports and actual DOM refs, not imaginary files. All UI text in English. Prefer clear code to unnecessary abstraction.
+
+A. Data and scene types (TypeScript):
+```ts
+export const SCENES = ['hero','range','battery','body','interior','launch'] as const;
+export type Scene = typeof SCENES[number];
+export type ModelId = 'luma'|'velo'|'tera'|'nova'|'aero';
+export interface Vehicle {
+  id: ModelId; name: string; kind: string; accent: string; tint: string;
+  range: readonly [number, number]; motorKW: number; chargeMinutes: number;
+  seats: number; description: string;
+}
+export interface VehicleAssets {
+  hero: string; thumb: string; nose: string; frontDark: string;
+  frontLit: string; cabin: string; cabinDetail?: string;
+  lampLeft?: string; lampRight?: string;
+}
+export const vehicles: readonly Vehicle[] = [
+  {id:'luma',name:'LUMA',kind:'Electric MPV',accent:'#DCE74D',tint:'#E9EF86',range:[440,590],motorKW:260,chargeMinutes:28,seats:6,description:'Space for a new generation.'},
+  {id:'velo',name:'VELO',kind:'Sports coupe',accent:'#8C2637',tint:'#E4ADB8',range:[390,510],motorKW:320,chargeMinutes:24,seats:2,description:'Precision in every line.'},
+  {id:'tera',name:'TERA',kind:'Electric SUV',accent:'#71765C',tint:'#C8CEB5',range:[430,570],motorKW:290,chargeMinutes:31,seats:5,description:'Explore with quiet confidence.'},
+  {id:'nova',name:'NOVA',kind:'Urban EV',accent:'#A599C6',tint:'#DFD8F0',range:[300,420],motorKW:125,chargeMinutes:26,seats:4,description:'A lighter way through the city.'},
+  {id:'aero',name:'AERO',kind:'Electric sedan',accent:'#AE5846',tint:'#E9C1B6',range:[480,630],motorKW:280,chargeMinutes:27,seats:5,description:'Effortless by design.'}
+];
+```
+In app state keep model ID, committed scene, pending request, rail open, route index and charge status. Derive displayed vehicle from committed model ID; keep outgoing and incoming snapshots distinct while transitioning. Never split specs into separately updated state variables. Asset manifest keyed by ModelId; validate every required asset. For initial render prioritize LUMA hero and selected thumbnail. Preload target hero/next scene via new Image().decode() (load fallback if decode unsupported), handle error/timeouts and do not commit a missing car as if successful.
+
+B. Full-bleed shell and internal curved field (CSS):
+```css
+:root { --floor:#92a3bb; --sky:#d6d4db; --paper:#fcfcf8; --ink:#191b20; --dark:#080808; --accent:#dce74d; --tint:#e9ef86; --gutter:clamp(18px,4vw,64px); }
+* {box-sizing:border-box}
+html,body,#root {margin:0;min-height:100%;width:100%}
+body {font-family: 'Auvren Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+.stage {position:relative;isolation:isolate;min-height:100svh;width:100%;overflow:clip;display:grid;grid-template-rows:auto 1fr;}
+.scene {position:relative;min-height:calc(100svh - 68px);isolation:isolate;overflow:clip;}
+.hero {background:linear-gradient(180deg,var(--sky),var(--floor) 48%);}
+.hero__curve {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;}
+.hero__name {position:absolute;inset:12% 4% auto;text-align:center;font-size:clamp(84px,20vw,340px);font-weight:200;letter-spacing:.18em;line-height:.95;color:#fff;white-space:nowrap;z-index:1;margin:0;}
+.hero__car {position:absolute;left:51%;top:53%;width:clamp(280px,44vw,920px);transform:translate(-50%,-50%);z-index:2;}
+.hero__car img {display:block;width:100%;height:auto;object-fit:contain;}
+.hero__caption {position:absolute;left:10%;bottom:10%;z-index:3;letter-spacing:.28em;line-height:2;font-size:clamp(11px,1vw,16px);}
+.hero__start {position:absolute;right:9%;bottom:10%;z-index:3;min-height:44px;}
+button,a {touch-action:manipulation}
+button:focus-visible,a:focus-visible {outline:2px solid currentColor;outline-offset:4px;}
+@media (max-width:767px){
+ .scene{min-height:calc(100svh - 90px);overflow:visible}
+ .hero{overflow:clip;min-height:max(560px,calc(100svh - 90px))}
+ .hero__name{inset:15% 0 auto;font-size:21vw;letter-spacing:.12em}
+ .hero__car{width:90%;top:48%;left:50%}
+ .hero__caption{left:6%;bottom:13%;max-width:58%;font-size:11px;letter-spacing:.17em}
+ .hero__start{right:6%;bottom:7%}
+}
+@media (prefers-reduced-motion:reduce){.decorative-motion{animation:none!important;transition:none!important;}}
+```
+Use a separate wrapper for animated transform so motion never overwrites the car's centering transform. Stage/header positioning must be tested with actual nav height; adjust fixed numbers above to a CSS variable or grid as needed. The curve is a real internal SVG surface, no clipped outer gradient frame. Example SVG shapes use normalized coordinates and can interpolate only when path command topology matches:
+```tsx
+<svg className="hero__curve" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+  <path fill="var(--tint)" d="M460 0 H1000 V520 C720 500 570 285 460 0 Z" />
+</svg>
+```
+For battery broad white bowl use M0 0 H1000 V380 C680 650 300 625 0 320 Z. For range left wedge use M0 0 C100 280 105 450 240 600 H0 Z. Crossfade separate SVG layers or use equal-topology morph; never apply CSS border-radius to a floating whole-site card. Keep curves behind content and car.
+
+C. Native WAAPI transition cancellation and safe commit (TypeScript):
+```ts
+export function animateAbortable(el: Element, frames: Keyframe[], options: KeyframeAnimationOptions, signal: AbortSignal): Promise<void> {
+  if (signal.aborted) return Promise.reject(new DOMException('Aborted','AbortError'));
+  const animation = el.animate(frames, options);
+  const cancel = () => animation.cancel();
+  signal.addEventListener('abort', cancel, {once:true});
+  return animation.finished.then(() => undefined).finally(() => {
+    signal.removeEventListener('abort', cancel);
+    // Persistent final state belongs to CSS/React, not retained fill animations.
+    animation.cancel();
+  });
+}
+export class LatestRequest {
+  private token = 0;
+  private active?: AbortController;
+  async run(work:(signal:AbortSignal,isCurrent:()=>boolean)=>Promise<void>, onError:(e:unknown)=>void) {
+    this.active?.abort();
+    const c = new AbortController(); this.active = c;
+    const id = ++this.token;
+    const current = () => id === this.token && !c.signal.aborted;
+    try { await work(c.signal,current); }
+    catch (e) { if (current()) onError(e); }
+    finally { if (this.active === c) this.active = undefined; }
+  }
+  cancel(){ ++this.token; this.active?.abort(); this.active=undefined; }
+}
+```
+Use one LatestRequest per scene/model controller, created once (ref) and cancelled on unmount. Stage a target snapshot, preload essential asset, run exit/enter with AbortSignal; check isCurrent() before committing any state. On interruption remove temporary overlays and restore canonical committed scene (or continue from measured visible state if implemented safely). Keep old scene until destination ready; show a small loading indicator only when needed. For WAAPI example above, final CSS state must be committed as part of completion before next paint; use React layout effect or staged class, not stale animation fill. Do not animate active transforms on multiple owners. Nonadjacent nav jumps use short coordinated crossfade, except BODY aperture. Preserve focus and prevent offscreen controls from receiving focus (inert or unmount outgoing content). Buttons stay responsive and route requests are not queued endlessly.
+
+D. Hero-to-range shared-car motion. Keep outgoing/entering car layer in a stable stage coordinate system; use measured rectangles (FLIP) rather than unrelated images teleporting. Example delta from two DOMRects:
+```ts
+export function flipFrames(from:DOMRect,to:DOMRect): Keyframe[] {
+  const dx=from.left-to.left, dy=from.top-to.top;
+  const sx=from.width/Math.max(1,to.width), sy=from.height/Math.max(1,to.height);
+  return [{transform:`translate(${dx}px,${dy}px) scale(${sx},${sy})`},{transform:'translate(0,0) scale(1,1)'}];
+}
+```
+Apply only to motion wrapper with transform-origin top left after final layout, never to a wrapper that already translates to center. If range car is intentionally clipped, measure an unclipped layout box. Hero word moves left/fades, map and text appear once car starts moving, curve crossfade/morph in sync. Keep asset identical; don't generate a different vehicle for range.
+
+E. Range route draw and interaction (SVG/React):
+```tsx
+import {useEffect,useRef} from 'react';
+const routes = [
+ {id:'coast',name:'Coastal Loop',km:380,d:'M85 90 C155 30 235 80 265 145 S360 270 220 295 S55 225 85 90',stops:[[85,90],[265,145],[220,295]]},
+ {id:'city',name:'City Circuit',km:240,d:'M100 105 L290 105 Q340 105 340 155 L340 250 Q340 280 290 280 L110 280 Q65 280 65 240 L65 150 Q65 105 100 105',stops:[[100,105],[340,155],[110,280]]},
+ {id:'hills',name:'Highland Escape',km:520,d:'M80 270 C90 110 180 45 220 125 S290 250 350 65',stops:[[80,270],[220,125],[350,65]]}
+] as const;
+export function RouteGraphic({index}:{index:number}) {
+ const route=routes[index] ?? routes[0]; const path=useRef<SVGPathElement>(null);
+ useEffect(()=>{
+   const p=path.current; if(!p || matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+   const length=p.getTotalLength();
+   const anim=p.animate([{strokeDasharray:`${length} ${length}`,strokeDashoffset:length},{strokeDasharray:`${length} ${length}`,strokeDashoffset:0}],{duration:900,easing:'cubic-bezier(.2,.75,.2,1)'});
+   return ()=>anim.cancel();
+ },[route.id]);
+ return <svg viewBox="0 0 420 340" role="img" aria-label={`${route.name}, ${route.km} km, illustrative route`}>
+   {/* Add original faint schematic road/contour paths in a separate layer. */}
+   <path ref={path} d={route.d} fill="none" stroke="var(--route-ink, #788516)" strokeWidth="4" strokeLinecap="round"/>
+   {route.stops.map(([x,y],i)=><circle key={i} cx={x} cy={y} r="6" fill="var(--route-ink, #788516)"/>)}
+ </svg>;
+}
+```
+Add labelled map nodes and buttons for each route; aria-pressed and live summary (not every animation frame). Compute charge stops using a transparent demo assumption if necessary, e.g. max(0, ceil(distance / lower concept range) - 1) as purely illustrative. No external map. Ensure active accent is dark enough on white; tint and route stroke may use different tokens.
+
+F. Battery simulation (React hook). Visual duration is separate from simulated minutes. Clean up RAF on model/scene switch and component unmount. No high-frequency aria-live announcements.
+```ts
+import {useCallback,useEffect,useRef,useState} from 'react';
+type Charge = {progress:number; running:boolean};
+export function useCharge(modelId:string) {
+ const [charge,setCharge]=useState<Charge>({progress:0,running:false});
+ const frame=useRef(0);
+ const stop=useCallback(()=>cancelAnimationFrame(frame.current),[]);
+ useEffect(()=>{stop();setCharge({progress:0,running:false});return stop;},[modelId,stop]);
+ const start=useCallback(()=>{
+   stop();
+   if(matchMedia('(prefers-reduced-motion: reduce)').matches){setCharge({progress:1,running:false});return;}
+   const t0=performance.now();setCharge({progress:0,running:true});
+   const tick=(now:number)=>{const p=Math.min(1,(now-t0)/3200);setCharge({progress:p,running:p<1});if(p<1)frame.current=requestAnimationFrame(tick);};
+   frame.current=requestAnimationFrame(tick);
+ },[stop]);
+ return {...charge,percent:Math.round(10+70*charge.progress),start};
+}
+```
+Derive minutes Math.round(charge.progress * vehicle.chargeMinutes). Use CSS custom property --charge as fraction for fill scaleY with origin bottom; SVG battery outline static, fill clipped inside. Add visible percent, simulated minute count, motor headline, Start/Replay button. On document hidden optionally pause or finish cleanly rather than running repeated animations. Component unmount on scene exit or explicitly reset. Use role=progressbar aria-valuemin=10 aria-valuemax=80 aria-valuenow={percent}; announce completion once via polite live region. Do not claim a real battery connection.
+
+G. Circular aperture — must match source visual.
+```ts
+export function apertureGeometry(stage:HTMLElement, trigger?:HTMLElement|null) {
+ const s=stage.getBoundingClientRect(); const b=trigger?.getBoundingClientRect();
+ const x=b?b.left+b.width/2-s.left:s.width*.5;
+ const y=b?b.top+b.height/2-s.top:s.height*.5;
+ const radius=Math.max(Math.hypot(x,y),Math.hypot(s.width-x,y),Math.hypot(x,s.height-y),Math.hypot(s.width-x,s.height-y))+4;
+ return {x,y,radius};
+}
+export function apertureFrames(g:{x:number;y:number;radius:number}):Keyframe[] {
+ return [{clipPath:`circle(0px at ${g.x}px ${g.y}px)`},{clipPath:`circle(${g.radius}px at ${g.x}px ${g.y}px)`}];
+}
+```
+Render actual incoming dark scene in absolute overlay inset:0, over the outgoing battery, clipped with these frames. Overlay coordinates MUST match measured stage and remain within stage; persistent nav higher z-index. Add optional 1–2px lime ring using synced circle SVG or omit if it produces mismatch. Animate ~550ms cubic-bezier(.2,.7,.25,1); on resize/interruption immediately settle or recalculate. After commit remove overlay, ensure BODY background is full black and controls live. Reduced motion: instant commit or <=120ms opacity fade. Never use a huge fixed px circle that leaves corners exposed on wide monitors. No full-page flash.
+
+H. Headlights/interior layered assets (CSS):
+```css
+.dark-scene {background:#080808;color:#f5f5f5;position:relative;min-height:100svh;isolation:isolate;}
+.front-stage {position:absolute;left:50%;top:51%;width:min(74vw,1000px);transform:translate(-50%,-50%);}
+.front-stage img {display:block;width:100%;height:auto;}
+.front-stage .lit {position:absolute;inset:0;opacity:var(--lamp,0);}
+.cabin-wrap {position:absolute;left:50%;bottom:0;width:min(60vw,850px);transform:translateX(-50%);}
+@media(max-width:767px){.front-stage{width:96vw}.cabin-wrap{width:94vw}}
+```
+Use identical pixel alignment and exposure/camera for frontDark/frontLit; animate opacity of lit render from 0 to 1 over 1.4–2.2 seconds, with brief soft stages. If using separate lamps, position using normalized anchors from the actual image; move lamp wrappers outward by ~4–6vw max and upward modestly in Interior, not the whole front silhouette. If no separate lamp assets, dissolve front reveal while cabin rises. Do not fake photoreal car lamps with two CSS rectangles. Cabin wrapper handles centering; animate inner element translateY(30–45%) to its final visible cropped position. Show Interior opens detail with actual wide cabin image, focus management and close button. Keep text/buttons layered above noninteractive assets.
+
+08 / MOTION TIMING AND INPUT POLICY
+Proposed user-driven timings tuned to source: rail open/close 380–520ms; initial title/car entrance 600–850ms; model swap 450–700ms after preload; hero->range shared car 850–1100ms; range route draw 800–1000ms; range->battery 650–850ms; charge demo 3200ms; aperture 500–600ms; lamp illumination 1400–2200ms; Body->Interior 750–1000ms. Easing: cubic-bezier(.2,.75,.2,1) for arrival; (.4,0,.2,1) for ordinary controls. Overlap text and curve changes rather than hard cuts. Reverse adjacent transitions by reversing compositional intent; never play charge backwards automatically. For nonadjacent use fast crossfade. No forced scroll lock, mandatory autoplay or long wait to navigate; user clicks Start, nav, scene CTA, and model rail. Optional arrow-key next/previous only when focus isn't inside interactive control and with a visible affordance. Touch tap works throughout. Motion should work under rapid clicks. Reduced motion bypasses movement and simulation waiting; retain final state and all controls. Do not play music/SFX by default. Respect tab visibility.
+
+09 / QUALITY, ACCESSIBILITY, PERFORMANCE
+Render real HTML text/control layers with semantic nav/main/section/button. Accessible names and active states, visible focus, meaningful alt text for cars, decorative SVG aria-hidden, drawer Escape and focus restore, modal focus trap if needed. 44px targets, readable contrast (WCAG AA target), no tiny illegible source typography. Ensure drawer doesn't trap background focus if modal. No overflow-x at 320px. Do not globally disable pinch zoom or scrolling. Resize does not reset model; device orientation changes keep controls reachable. Use a simple visual hierarchy and no unrelated animation.
+Image strategy: responsive AVIF/WebP if supported, alpha WebP or PNG when needed, real transparent backgrounds, accurate soft contact shadows, width/height to avoid shift. Crop nose from hero ONLY if its resolution/angle supports the close-up; otherwise render matched separate asset. Preload first hero and next critical asset only; lazy load cabin detail and other models; no all-assets-on-start. Proposed budget: initial compressed JS <=200KB target excluding image assets, first-screen critical image payload <=1.5MB target, avoid oversized textures, thumbnails <=70KB each where quality allows; review actual results rather than falsely claim budgets. Try to maintain smooth 60fps on capable desktop; test lower-powered mobile, avoid large blur filters and excessive layers. No base64 multi-megabyte renders. Use onError fallback text/loading with retry; never silently replace missing cars with unrelated ones. Static app should run without paid keys. No tracking, location, cookies or accounts necessary. Add descriptive title/metadata, favicon original mark, share image only if actual asset exists. Do not claim real EV range, charging, sales or delivery.
+
+10 / EXECUTION ORDER AND ACCEPTANCE GATES
+Phase A: inspect supplied source and actual repo, confirm target framework, produce compact scene/asset mapping and check asset capability. Design is locked above. Identify if reference video can be read; use cropped sheet if not. Do not use the reference as production media. If actual photorealistic asset generation/rendering is available, create consistent model assets according to final section before integrating. If not, request missing production assets or produce an honestly labelled layout-only preview with unobtrusive placeholder containers, not a purported photoreal final. Keep generated asset filenames mapped and verify visually. The default LUMA needs hero, nose, dark and lit front, cabin and thumb to demonstrate all scenes. Other models require their own matching assets before full release.
+Phase B: implement shell, tokens, responsive layout, data-driven model switch and static scenes. Verify model identity and layout against cropped frames, then checkpoint. Phase C: implement scene controller, shared car motion, range, gauge, aperture and dark/interior transitions. Verify rapid navigation, back/close and reduced motion. Phase D: add real assets, tune timing, inspect actual desktop/mobile previews, optimize and run build/tests. Fix core defects before completion; do not restart existing working project. Use actual tool-supported commands and report output. No deployment unless asked; optional static hosting after build.
+Acceptance checklist:
+[ ] Full viewport contains only internal experience, no floating video card, outer gradient, border or large outer shadow.
+[ ] Default LUMA hero composition matches reference hierarchy: huge thin name behind original photoreal car, lime arc, blue-grey base, upper nav, bottom caption and arrow.
+[ ] All five thumbnails select distinct matching vehicles, with correct model name/specs/accents in every scene. No stale async swap; missing asset reports honestly.
+[ ] Six nav entries work; Start/next buttons reach intended scene; menu and interior detail close via button and Escape; active state/focus correct.
+[ ] Range route cards draw distinct routes, update selected distance/stops, no live-map claim.
+[ ] Charge animates 10–80%, updates simulated minutes, replay works, selected model resets, no real charging claim.
+[ ] Battery->BODY circle starts at actual hotspot, covers every corner, leaves no stale overlay under rapid nav or resize.
+[ ] Headlights retain correct alignment, dark stage legible, cabin rises and Show Interior opens correct model content; Launch buttons work.
+[ ] Test desktop 1440x900 and 1920x1080, tablet 768x1024, mobile 390x844 and 320px width; inspect landscape; no horizontal scroll, cropped controls, accidental blank scene or touch-only blockers.
+[ ] Reduced motion and keyboard work; image alt and focus states meaningful; no invisible keyboard targets.
+[ ] No broken image paths or unresolved imports, runtime console errors, fabricated backend success or unnecessary API key prompt.
+[ ] Run available npm/pnpm/yarn build, typecheck/lint/test scripts; report actual pass/fail/unrun; inspect browser screenshot if available, otherwise state not inspected. Check asset sizes and performance if tooling permits. No invented measurements or claims.
+Final report: changed files, verified working flows, screenshots actually captured, tests executed and outcomes, asset ledger with missing items, limitations and run commands. Do not describe placeholder preview as complete. Keep this as a standalone project.
+
+11 / SELECTED VISUAL REFERENCES AND ASSET MAPPING (LAST SECTION)
+REFERENCE-ONLY INPUTS: attach original file 938d8d0129a6d69fc2c91355c1bf43a3.mp4 and/or AUVREN_Reference_Frames.jpg (cropped frames from same input). The sheet is supplementary, not production artwork. Brandier_Vibe_Coding_Prompt_Protocol(1).txt is workflow guidance, not visual assets. No original public site/source confirmed; do not invent one. Use reference frames for composition, not for image extraction into the live site. Crop bounds approximate; any thin edges in sheet are not a design instruction. Keep all reference files outside shipped public assets.
+Frame mapping: 0.0 rail / 1.6 hero / 3.75 transition / 4.25 and 5.6 range / 9.5 battery / 13.1 filled gauge / 14.1 aperture / 14.4 aperture coverage / 19.0 headlights / 20.6 interior. Original video is timing authority.
+
+PRODUCTION ASSETS — planned names only, not existing files. Create or acquire rights-cleared original assets and verify actual paths before imports. Repeat each set for luma, velo, tera, nova, aero. Do not ask for a paid runtime API key. If image-generation tools exist, generate one approved visual identity per model, then use that image/model as reference for all views. If true 3D model is provided, render consistent camera angles/materials from same geometry. Never substitute source Volkswagen assets. No claim these files have already been generated.
+- {id}-hero.webp: 1800–2400px wide master, clean alpha, entire car incl wheels, front three-quarter view facing right, camera near wheel/waist height, 50–65mm equivalent lens, no text/watermark, original AUVREN small mark only if legible; keep same camera for all five hero renders. Ground shadow as separate alpha if needed or integrated soft contact shadow; do not include studio background rectangle. Transparent edges clean, tire bottoms aligned, no excessive chromatic aberration.
+- {id}-thumb.webp: crop/downsample approved hero, 200–320px wide, transparent, centered whole car; no separate inconsistent generation. Sidebar ring is UI, not baked.
+- {id}-nose.webp: matched vehicle closer front three-quarter shot oriented so nose points inward toward center when anchored on right. Same headlights/wheels/body/color as hero; original crop may be used only when composition and resolution suffice. Alpha or controlled floor shadow. No mirrored logo or mismatched steering/lamps.
+- {id}-front-dark.webp and {id}-front-lit.webp: perfectly aligned same front camera, straight-on symmetrical, same pixel dimensions 1600–2200px, black #080808 environment or clean alpha, body nearly hidden, matching lamp positions, physically believable soft localized lamp illumination. Dark and lit variants differ only in light intensity; do not regenerate geometry independently. Avoid visible studio seams. Optional {id}-lamp-left.webp and {id}-lamp-right.webp: aligned separate transparent lamp regions and anchors for split transition.
+- {id}-cabin.webp: photoreal roofless oblique/top view, vehicle nose consistently oriented, original cabin design with exact model seat count, wheelbase/doors aligned to hero, premium warm neutral fabric, satin metal, black glass and restrained ambient light. Transparent master ~1800px wide; whole cutaway visible, CSS handles initial crop from bottom. {id}-cabin-detail.webp optional wide interior view for detail, accurate steering wheel and displays with no fake readable claims.
+- auvren-mark.svg: original angular open A described above. One possible geometric SVG implementation:
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M11 49 32 14 53 49M19 36h26M25 49l7-12 7 12"/></svg>
+- route backgrounds and icons: original SVG authored in code; light abstract road lines, small labelled stops, battery gauge and arrows, no external raster map. No large CSS illustrations pretending to be car photography.
+
+IMAGE GENERATION BRIEF / CONSISTENCY: automotive advertising realism; original clean industrial design, accurate four wheels, plausible tire contact, correct glass refraction/reflections, realistic body panel seams, flush handles, physically plausible LED optics; soft overhead studio strip light, large side softbox, neutral fill, realistic metal clearcoat, calibrated color, subtle roughness, correct scale; no plastic toy look, no alien sci-fi appendages, no VW branding, no existing car clone, no words, no frame, no background presentation, no UI, no unrelated objects. Prioritize LUMA first, then remaining models. Establish and lock each model silhouette/trim/lighting reference before generating all views; reject inconsistent angles and designs. For optional real GLB path use physically based material/normal/roughness maps, HDRI or original studio lighting, contact shadow, compressed textures and responsive quality tiers. Do not choose GLB just for marketing claims.
+
+Manifest acceptance: actual assets verified and imported through bundler, mapped per ModelId to hero/thumb/nose/frontDark/frontLit/cabin (+optional). Record filename, pixel dimensions, file bytes, alpha/format, source/rights status, model ID and role. Missing assets are BLOCKERS for photorealistic release, not a reason to substitute unrelated images. The site itself must never include the reference video/sheet as a background or replace actual interactivity with playback.
+
+END OF MASTER SPECIFICATION

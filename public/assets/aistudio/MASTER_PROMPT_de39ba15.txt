@@ -1,0 +1,249 @@
+AUVREN | ENVIRONMENTAL REALISM & AUTOMOTIVE RENDERING UPGRADE
+Brandier Studio — Reference-First Vibe Coding Protocol | v2.0
+AUTHORITATIVE PATCH SPECIFICATION — EXISTING PROJECT ONLY
+
+01. ROLE, GOAL AND SCOPE
+Act as a senior creative frontend engineer, automotive CGI art director, environment artist, motion designer and QA engineer. Upgrade the existing AUVREN application in Google AI Studio or its current repository. Do not create a new application, migrate frameworks, or redeploy another Brandier project. Deliver actual integrated changes, not a description, static screenshot or video masquerading as a website.
+
+The approved base website is already implemented. It has five concept vehicles, a fixed circular pedestal, large thin model typography, a silver-blue gradient field and a model-colored curved field, existing header and audio control, IGNITE and START buttons, and model / RANGE / CHARGE / BODY / CABIN / LAUNCH navigation. The change is localized: richer vehicle rendering and grounding, subtle living environments BEHIND the existing hero backgrounds, clean vehicle dissolve, and physically aligned BODY headlights. Preserve all working features, responsive behavior, original branding, data, and section transitions. The old reference's outer presentation background is not part of the site. The concept brand and specifications are fictional; retain the disclaimer. Do not collect actual orders or introduce new backend functionality.
+
+MUST: fix AERO and all wheel contact; retain all five current car identities; preserve original silver-blue and curved model-colored shape; add five distinct photorealistic environments with subtle movement on hero screens only; correct BODY light origins; retain clean model switching; test integration and mobile. SHOULD: coherent materials, ambient reflections, real depth, natural wind, lightweight implementation. OPTIONAL: actual real-time 3D environments when suitable rights-cleared geometry, renderer and performance budget exist. EXCLUDE: new layouts, generic dealership UI, redesigns of Range/Charge/Cabin/Launch, heavy game engine, mandatory paid APIs, arbitrary particles, excessive bloom, external presentation frame or browser chrome. No blanket car shrink or enlargement: the latest screenshots already show reduced scale; tune only where necessary.
+
+02. REFERENCE FIRST AND PRIORITY ORDER
+Open the actual supplied images and inspect the repository before editing. The references are indexed at the end. Current screenshots are the authoritative visual identity and layout; the final generated concept board is a direction reference for how environments can sit under the colored curves, not a pixel-perfect replacement. The board may introduce extra wordmark placement, different proportions or vehicle details: do not copy those deviations. Retain the current original header, controls, car silhouettes, scale, pedestal shape, curves, colors and nav. The board's outer dark canvas, rounded panel framing and reflections are not website elements. Its environment intensity may still be stronger than intended: reduce it until the original design dominates. Blender/Maya screenshots are visual benchmarks for depth, lighting, geometry and surface realism, not literal locations to reproduce. Original video/frames are only a baseline for motion grammar. Never use screenshots as production backgrounds or extract car assets from them. User instruction overrides an incidental detail in any reference.
+
+Observed from latest screenshots: LUMA is a yellow/silver MPV; VELO a red sports coupe; TERA an olive SUV; NOVA a lavender compact hatchback; AERO a copper fastback. All use the same silver-blue and variant-specific curved color fields, central product pedestal, large title and bottom controls. AERO's grounding/stance is a reported defect, and BODY screenshot shows distracting bright areas around the hood instead of a clean controlled lamp reveal. Precise cause and existing asset type are not established from screenshots. Inspect actual image alpha/crop, scene transforms and light layers before deciding a repair. Do not assert a specific existing stack or claim the site has actual 3D until verified.
+
+03. INSPECTION AND SAFE EXECUTION
+Inspect package.json, lockfile, scripts, source tree, asset imports, model data, scene and nav state, hero background shapes, vehicle stage layout, the model-switch state machine, BODY dim/activate logic, and renderer. Determine if each visual is a 2D cutout, pre-rendered frame, video or true GLB/GLTF. Record exact files and existing test/build commands. Save a reversible checkpoint using available project workflow. Record baseline screenshots at current mobile and desktop widths before any edit. List missing assets and choose a compatible route. Implement and validate one small phase at a time. Do not blindly paste illustrative modules below into an unrelated architecture. Use existing CSS/React/JS/TS/GSAP/WAAPI/Three.js mechanisms if present; use one renderer and one transition owner. Do not add Next.js to a Vite app. No credentials or runtime image-generation service. If new assets cannot be created in the environment, keep existing assets and disclose the limitation; do not generate fake paths or silently downgrade quality.
+
+04. LOCKED CREATIVE DIRECTION
+Original style: airy premium automotive product stage; large negative space, thin wide-tracked titles, matte silver-blue gradient, dominant curved accent field, clean buttons, quiet realistic depth. Environment is an enhancement behind the composition, not the hero's replacement. Keep title and copy crisp and legible. The top half may show a restrained sky and distant landscape, mid-ground gentle environmental depth, bottom fade into the existing silver-blue / model accent surface. Do not put busy trees or architecture directly behind critical type or controls. Keep the product foreground sharper than scenery. Use consistent photographic exposure, perspective and color grading; no neon or fantasy clutter.
+
+Model design / environment / motion:
+LUMA — exact yellow/silver MPV; existing lime curved accent. Spring valley with realistic grass, foliage, distant hills, pale sky, soft daylight. Gentle grass and leaf sway; a few drifting green leaves with natural irregular trajectories; slow cloud motion. Warm-neutral light. Maintain the yellow vehicle and silver roof.
+VELO — exact deep crimson coupe; existing rose/red accent. Refined modern highway/architecture, distant skyline, muted rose sunset. Slow clouds and thin haze; slight reflection changes. No fast traffic, neon, racing effects or busy city lights.
+TERA — exact olive SUV; existing muted olive accent. Alpine mountain terrain, rocky slopes, pine trees and low fog. Swaying pine branches, drift of fog, distant cloud movement. Rugged but clean, soft diffuse daylight.
+NOVA — exact lavender compact; existing pale lavender accent. Elegant modern urban park/city skyline with sparse cherry blossom branches. A few falling petals, gentle branch movement and light cloud drift. No cartoon flowers or bright pink overload.
+AERO — exact copper fastback; existing peach/copper accent. Open sandstone canyon, distant desert hills, golden hour. Sparse wind-blown fine sand near the ground, thin haze and slow clouds. No sandstorm, no orange wash on controls. Keep the car level and firmly on the existing pedestal.
+
+The theme choices are proposed design defaults, not observed source functionality. Apply environment only to hero/model screen. BODY stays near-black. Existing Range/Charge/Cabin/Launch remain unchanged apart from regression repairs directly caused by this patch.
+
+05. RENDERING STRATEGY AND ASSET CONTRACT
+First choose the best available tier; keep one consistent interface for tiers. Tier A: genuine 3D only when actual high-quality GLB/GLTF and textured landscape assets are available, compatible with the renderer, and performance validated. Use physically based materials, correct scale, environment lighting, calibrated exposure and shadows. Tier B (recommended practical fallback): original/authorized photorealistic pre-rendered environment plates split into sky, distant background, mid-ground and vegetation/atmosphere; animate with depth-dependent parallax, sparse real-texture animated elements or a short seamless pre-rendered loop. This is 2.5D, not genuine interactive 3D. Keep the real UI and product separate. Never call a still image a fully modeled environment. Do not create primitive low-poly mock mountains/trees as a supposed photorealistic scene. Static poster fallback must preserve composition and function.
+
+Vehicle quality: retain the exact current body silhouette, color split, lamp design, grille/trim, roof, wheels and model identity. Use the same high-quality reference-consistent assets across sections. If re-rendering is possible, match current three-quarter view and camera lens; avoid altering perspective or stretching. Preserve clean alpha boundaries, metallic paint, glass reflections, detailed rims and realistic tire contact. Remove baked background artifacts and excessive highlights. If true geometry exists, improve PBR materials and use calibrated IBL with subtle direct light. Do not introduce a random stock vehicle or borrow another brand's car. Generate production assets only from authorized material; verify actual files before referencing them.
+
+Environment asset brief: no vehicle, pedestal, logo, UI or text baked in; matching scene horizon and stage camera, realistic textures and lighting, original artwork, mobile portrait and desktop wide crop with safe negative space, separate transparent vegetation if needed. Keep high-resolution masters offline and optimized production derivatives. A static poster must load immediately; animate only after necessary assets are ready. Use WebP/AVIF when supported; keep alpha for transparent overlays. If using loops, muted playsInline and poster with no autoplay audio; fallback if play fails. Do not create all five live canvases/videos simultaneously. Use one active scene and at most one incoming scene during transition; suspend hidden/inactive work.
+
+06. LAYER COMPOSITING CONTRACT
+Back-to-front: base fallback → environment plates and distant motion → original silver and model-colored curve as ONE compositing group → title → pedestal/contact shadows/vehicle → sparse foreground natural details where justified → original UI. Background shape silhouette must remain exactly the current design. Make the original background group translucent, not the entire hero. Avoid stacking two opaque backgrounds at 84% opacity over the same area, as this hides the environment. Preserve existing clipping paths and gradients. If the original background is set on the hero itself, move its exact visual declarations into a dedicated absolute background group without moving the UI. Only the environmental layer may parallax. No shifting pedestal/vehicle due to background motion.
+
+Illustrative CSS (adapt selectors to inspected repo; not a full implementation):
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.hero-env, .hero-color-composite, .hero-env-front {
+  position: absolute; inset: 0; pointer-events: none;
+}
+.hero-env { z-index: 0; overflow: hidden; }
+.hero-env > img, .hero-env > video, .hero-env > canvas {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.hero-color-composite { z-index: 2; opacity: var(--theme-opacity, .84); }
+/* Place both original background shapes inside this ONE group. Preserve their existing clipping and colors. */
+.hero-title { z-index: 3; }
+.hero-product-stage { z-index: 5; }
+.hero-env-front { z-index: 6; }
+.hero-ui { z-index: 7; }
+/* Use positioned existing elements or grid stacking so z-index applies; keep all approved layout anchors. */
+@media (prefers-reduced-motion: reduce) {
+  .hero-env-motion, .hero-env-front { animation: none !important; transition: none !important; }
+}
+
+Start at 0.84 opacity on the color composite; tune in 0.80–0.90 range against actual screenshots, using different values only if necessary. Environment should read as subtle living scenery, not a full-screen landscape poster. Keep lower copy/buttons against a calm gradient. If needed use a separate bottom gradient veil that strengthens toward the lower UI. Do not apply blur to vehicle, typography or entire screen. Preserve current original gradients and color variants exactly unless a small documented contrast adjustment is required. A/B compare the scene with environment disabled; the original site should remain visually recognizable.
+
+07. VEHICLE STANCE AND PEDESTAL FIX
+Inspect each vehicle's actual visible alpha bounds and wheel contact points or wheel mesh coordinates. AERO is priority, but check LUMA, VELO, TERA, NOVA too. Do not assume a global Y offset. Ensure vehicle body stays level in perspective; do not rotate an entire 2D cutout to force both visible tire contacts onto a horizontal line. Perspective naturally places distant tires higher in the image. Correct camera mismatch with a new consistent render if necessary. Do not stretch the vehicle. Preserve realistic underbody clearance; no clipping, floating, sinking, shadow detachment. Keep all visible wheel contact points within the top surface, not necessarily the car bumpers. Fix shadows at actual tire contacts, with wider soft underbody shadow separate from the sharper tire shadows. Do not use a big generic glow as grounding. Pedestal is fixed across model switches and environmental movement.
+
+Illustrative normalized image placement pattern. Measure anchors from ACTUAL decoded assets; do not invent per-model values. Coordinates are fractions of the source image bounding box after consistent alpha trimming. Reference the current pedestal's projected top surface in the same stage coordinate system. Use one horizontal scale for X and Y to preserve aspect ratio. The projected wheel midpoint is the anchor, not necessarily the bottom pixel. Additional contact points must fit on the projected ellipse; if not, revise scale or render perspective.
+
+type Point = { x: number; y: number };
+type MeasuredAsset = { naturalWidth: number; naturalHeight: number; anchor: Point; contacts: Point[] };
+function placeAsset(asset: MeasuredAsset, target: Point, widthPx: number) {
+  const heightPx = widthPx * asset.naturalHeight / asset.naturalWidth;
+  const left = target.x - asset.anchor.x * widthPx;
+  const top = target.y - asset.anchor.y * heightPx;
+  return { left, top, width: widthPx, height: heightPx,
+    contacts: asset.contacts.map(p => ({ x: left + p.x * widthPx, y: top + p.y * heightPx })) };
+}
+function withinPlatform(p: Point, center: Point, rx: number, ry: number) {
+  return ((p.x-center.x)/rx)**2 + ((p.y-center.y)/ry)**2 <= 1;
+}
+
+Use ResizeObserver on the existing stage to recompute from actual dimensions. Position shadows with the same measured anchors and transforms. In true 3D, use wheel mesh world bounds or calibrated contact nodes and the actual pedestal plane in world space. Adjust root height so the lowest wheel contact aligns to the plane, preserve correct chassis geometry, verify all wheel contacts and shadow bias. Do not promise every invisible tire can be checked from a single photo. Inspect rendered views on desktop/mobile and tune each model independently. Latest screenshots indicate car widths roughly 52–56% of mobile viewport and platform about 83%; use existing accepted sizes as the baseline, not a forced new universal percentage.
+
+08. LIVING ENVIRONMENT MOTION
+Keep movement restrained, continuous, physically plausible and separate from product switching. Sky drifts slowly (25–60s visual cycle); distant hills almost static, mid-ground parallax smaller than foreground. Use small depth-dependent offsets (~3–12px as starting range on desktop) with smooth damping. Gentle wind direction drives grass/branches and individual leaves/petals. No jitter, rhythmic bouncing, random glowing dots or large repetitive sprites. On touch devices use slow ambient movement rather than requiring pointer hover; avoid device-orientation permission. Keep foreground effects away from buttons and vehicle identity. Limit sparse drifting sprites (e.g. 3–8 visible depending on viewport), vary scale, rotation, paths and timing, avoid synchronized repetition. Sand is subtle low ground haze, not confetti.
+
+Example of an efficient 2.5D parallax controller (integrate into existing lifecycle; no duplicate RAF loops):
+function startParallax(stage: HTMLElement, layers: {el: HTMLElement; depth: number}[]) {
+  let x = 0, y = 0, cx = 0, cy = 0, raf = 0, disposed = false;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const onMove = (e: PointerEvent) => {
+    if (e.pointerType !== 'mouse') return;
+    const r = stage.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    x = Math.max(-1, Math.min(1, 2*(e.clientX-r.left)/r.width-1));
+    y = Math.max(-1, Math.min(1, 2*(e.clientY-r.top)/r.height-1));
+  };
+  const onLeave = () => { x = 0; y = 0; };
+  const reset = () => { for (const {el} of layers) el.style.transform = ''; };
+  const frame = () => {
+    if (disposed || document.hidden || reduced.matches) { raf = 0; return; }
+    cx += (x-cx)*.055; cy += (y-cy)*.055;
+    for (const {el,depth} of layers) {
+      el.style.transform = `translate3d(${cx*depth}px, ${cy*depth}px, 0)`;
+    }
+    raf = requestAnimationFrame(frame);
+  };
+  const sync = () => {
+    cancelAnimationFrame(raf); raf = 0;
+    if (disposed || document.hidden || reduced.matches) { reset(); return; }
+    raf = requestAnimationFrame(frame);
+  };
+  stage.addEventListener('pointermove', onMove);
+  stage.addEventListener('pointerleave', onLeave);
+  document.addEventListener('visibilitychange', sync);
+  reduced.addEventListener('change', sync);
+  sync();
+  return () => {
+    disposed = true; cancelAnimationFrame(raf); reset();
+    stage.removeEventListener('pointermove', onMove);
+    stage.removeEventListener('pointerleave', onLeave);
+    document.removeEventListener('visibilitychange', sync);
+    reduced.removeEventListener('change', sync);
+  };
+}
+
+Use separate nested elements for wind animations and parallax so CSS and JS do not overwrite each other's transform. Overscan environmental plate edges by a few pixels to prevent exposed gaps. In real 3D use actual textured leaves/grass and a low-amplitude vertex wind shader only where assets support it; use instancing and distance LOD, simple shadow policy. Do not implement a second expensive particle simulation. Suspend offscreen scenes and respect reduced motion.
+
+09. MODEL SWITCH — SOFT MATERIAL DISSOLVE
+Remove any remaining artificial circular particles or scatter effects. Natural environmental leaves and petals are independent from the vehicle transition and must not spawn from the car. Preload incoming vehicle and environment before starting. Keep current scene visible if preload fails. Animate outgoing car gradually into transparency using a continuous soft organic alpha mask, not detached dots. Start incoming car when outgoing almost disappears. Pedestal fixed; outgoing and incoming each use their own calibrated stance. Crossfade environmental plates and composite colors, synchronize title, current model, copy and nav state with one commit. Total target 900–1200 ms, adjust after inspection; reduced motion short opacity fade or instant replacement. Do not let two solid cars overlay or show a blank scene. Handle rapid model selection with latest-request queue; finish current transition safely, then process latest requested ID. Cancellation/unmount cleans up animations and restores coherent committed state. Existing START and other controls must remain functional.
+
+Optional fragment shader pattern ONLY for existing shader-capable vehicle layer. Use actual alpha texture UVs; combine with existing material alpha logic rather than replacing the entire renderer. Noise is a coherent continuous field on the vehicle surface, not emitted geometry. The endpoint progress values must make entire layer opaque/transparent as appropriate; no edge glow.
+
+float hash21(vec2 p) { return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }
+float smoothNoise(vec2 p) {
+  vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+  return mix(mix(hash21(i),hash21(i+vec2(1,0)),f.x),
+             mix(hash21(i+vec2(0,1)),hash21(i+vec2(1,1)),f.x),f.y);
+}
+float dissolveAlpha(vec2 uv, float progress) {
+  float field=0.65*uv.x+0.35*smoothNoise(uv*11.0);
+  float cut=mix(-0.08,1.08,clamp(progress,0.0,1.0));
+  return smoothstep(cut-0.035,cut+0.035,field);
+}
+// Multiply the existing output alpha by dissolveAlpha(uv, progress).
+// Reverse progress for entry. Use calibrated alpha handling/depth sorting in existing renderer.
+
+Fallback use existing WAAPI/CSS opacity animation, optionally a soft pre-rendered mask sequence. No heavy shader requirement just to fade an image. Preserve user-facing transition continuity.
+
+Illustrative latest-request control flow (wire real preload/animation/commit functions and error handling):
+let committedId = initialModelId;
+let desiredId = committedId;
+let running = false;
+let alive = true;
+async function requestModel(id: ModelId) {
+  desiredId = id;
+  if (running || !alive) return;
+  running = true;
+  try {
+    while (alive && desiredId !== committedId) {
+      const next = desiredId;
+      try { await preloadModelAndEnvironment(next); }
+      catch (error) {
+        reportAssetError(error);
+        if (desiredId === next) desiredId = committedId;
+        continue;
+      }
+      if (!alive) break;
+      if (next !== desiredId) continue;
+      const previous = committedId;
+      try {
+        await animateOutgoing(previous, next);
+        if (!alive) break;
+        commitModel(next); committedId = next;
+        await animateIncoming(next);
+      } catch (error) {
+        restoreStableVisualState(committedId); reportAssetError(error);
+        if (desiredId === next) desiredId = committedId;
+      }
+    }
+  } finally { running = false; if (alive) restoreStableVisualState(committedId); }
+}
+// This example assumes existing project lifecycle and real integration functions.
+// On teardown set alive=false and cancel the actual active animations/resources.
+
+10. BODY SECTION — HEADLIGHT CALIBRATION
+Keep the current dark cinematic studio, front vehicle shot, title, Dim Optics and Explore Interior controls. Fix erroneous emitters for all five models. Inspect whether stray light is a baked highlight in the dark image, a CSS overlay/glow, or a real light object. Reflections can exist on bodywork but must be physically plausible, subtle, and not look like the hood itself is emitting light. If baked highlights are wrong, replace the BODY asset with a matching dark/lit render from the same vehicle and angle. A CSS position adjustment cannot repair light baked into the source image.
+
+For image-based rendering: use per-model normalized coordinates and masks measured from actual headlight lenses. Anchor masks to the image's rendered content box (not hero viewport). If object-fit contains the image, calculate content rect first; preferably use one common wrapper with the exact asset aspect ratio. Prefer matching off/on lamp overlays or full-frame off/on render pairs aligned pixel-perfectly. Glow stays within/near lamp, with subtle controlled beam and optional realistic floor spill. No oversized radial gradients elsewhere on the car. Headlight state controls BOTH emissive layer and related floor illumination. For real 3D attach emissive materials and spotlights to actual lens geometry/local transforms. Point along lens optical axis; use realistic beam angle, intensity and falloff; use calibrated shadows and restricted bloom. No independent glowing wheels, hood or windshield. Visible volumetric cones are optional and only appropriate with subtle haze; avoid exaggerated flashlight beams.
+
+Illustrative model-specific image metadata contract:
+type LampAnchor = { x: number; y: number; width: number; height: number; angleDeg: number };
+type BodyCalibration = { left: LampAnchor; right: LampAnchor };
+// Populate from actual images; never reuse one guessed coordinate pair for all five.
+// In an exact-aspect-ratio wrapper: left = x*100%, top = y*100%, width = width*100%.
+// Use aligned shape masks or lit/off asset pair rather than generic circular lights.
+// Match existing Dim Optics button state, aria-pressed if appropriate, and dim/restore animation.
+
+11. PERFORMANCE, RESPONSIVENESS, ACCESSIBILITY
+Do not ship unnecessary 3D dependencies. Existing project stack wins. No paid runtime APIs. If image-based approach achieves realism and natural depth, prefer it over heavy live 3D on phones. Aim for stable 30fps or better on representative mobile device when animation enabled, 60fps where feasible; not a guarantee. Measure actual performance, record device/browser or emulator. Initial active hero environment ideally within ~0.5–1.5 MB optimized, vehicle imagery within ~0.3–1 MB where visual quality permits; use measured budgets and adapt. Use lazy-load for inactive models, prioritize active assets; cache decoded assets with memory bounds. Avoid decoding all large textures/video at once. Limit device pixel ratio for WebGL if used (start 1–1.5 mobile, adapt). Dispose resources on model switch/unmount; avoid event/listener leaks. Pause on document hidden and off-hero. Respect prefers-reduced-motion; no forced audio autoplay. Preserve mute control and user gesture policy. No decorative layers blocking pointer events. Preserve keyboard navigation, focus visibility, readable contrast, accessible labels and existing touch targets. Preserve full-bleed viewport and mobile safe-area insets. No browser chrome inside website. Test 360x800, 390x844, 430x932, 768x1024, 1440x900 and wide desktop. Keep current nav, buttons and text from overlapping the car or disappearing behind safe areas.
+
+12. PHASES, ACCEPTANCE AND REPORTING
+A. Inspect and baseline; verify project, actual assets, shape layering and source of defects. B. Correct vehicle asset fidelity and per-model contact/scale; check AERO first. C. Correct BODY lamps across all five and verify Dim Optics. D. Implement LUMA environment with existing curve preserved; compare current and new preview. Only extend same verified architecture to the other four once composition is correct. E. Add model-specific environmental movement, clean dissolve and coordinated state changes. F. Test and fix regressions. Keep changes isolated, no destructive rewrite. If assets unavailable, make only supported changes and report blocked items.
+
+Acceptance tests:
+- Current five model identities and all original hero UI, curved geometry, text placement and pedestal are recognizable; compare directly to current screenshot references. No extra header wordmark merely because generated preview contains one. No device frames or board backdrop.
+- All visible wheel contacts lie on the platform top surface, shadows align, AERO no longer appears tilted/floating. No car deformed to force grounding. Verify all five on mobile/desktop.
+- Environment subtly visible through original silver and model color composition; not visually dominating; each model distinct. Motion looks wind/atmosphere driven; vehicle and pedestal static. No unintended motion of text/buttons.
+- Switching LUMA→VELO→TERA→NOVA→AERO and reverse works; rapid selection and selecting current model do not break state; preload failure retains usable current scene; no detached dots/particles, flicker or wrong model data.
+- All five BODY scenes: headlight masks/real emitters aligned to actual lamps; no false hood emitters; Dim Optics toggles correctly and floor spill follows. Existing Explore Interior works.
+- Existing Range/Charge simulation, cabin, launch, model rail, nav, START, IGNITE, audio toggle and section transitions behave as before. Preserve fictional disclaimer and no real-world claims.
+- Test viewport sizes, resize/rotation, hidden tab, reduced motion, asset errors, keyboard and touch. Inspect console/network, build/typecheck/lint with actual existing scripts; report results, do not claim tests not run. Record actual performance if measured.
+
+Return changed file list, asset inventory with actual paths, before/after observations, tests and outcomes, unresolved limitations, and run/build instructions relevant to existing stack. Do not assert that production assets or 3D files exist merely because the reference package contains images. The package is a specification and visual reference collection, not a runnable website or a finished asset library.
+
+13. SELECTED VISUAL REFERENCES AND ASSET MAPPING (END OF PROMPT)
+Paths are relative to this extracted package. References are not production imports.
+
+AUTHORITATIVE CURRENT WEBSITE (crop excludes browser/AI Studio chrome):
+references/current/01_luma.png — LUMA car identity and lime/silver composition.
+references/current/02_velo.png — VELO car identity and rose/silver composition.
+references/current/03_tera.png — TERA car identity and olive/silver composition.
+references/current/04_nova.png — NOVA car identity and lavender/silver composition.
+references/current/05_aero.png — AERO copper car, pedestal alignment repair target.
+references/current/06_body_headlights.png — BODY dark scene and stray illumination repair target.
+
+DESIGN DIRECTION:
+references/preview/01_final_environment_direction.png — generated five-model visual concept board. Use only internal hero scenes as environmental layering direction. Preserve current UI, not board changes. Use more subdued scenery if necessary. Static concept, not live rendering or validated assets.
+
+3D ENVIRONMENT QUALITY REFERENCES:
+references/environment/01_environment_architecture.png — realistic built environment, textured geometry and natural shadows.
+references/environment/02_environment_terrain.png — terrain, vegetation and architectural depth.
+references/environment/03_environment_lighting_assets.png — natural light, foliage and scene asset decomposition. Pinterest UI and unrelated content are not design elements. Do not use these third-party screenshots as production artwork.
+
+ORIGINAL MOTION REFERENCE:
+references/original/01_original_website_frames.jpg — cropped historical sequence baseline.
+references/original/02_original_motion_reference.mp4 — original 21.4s reference video, internal website only. Preserve existing working implementation rather than rebuilding to match it.
+
+PRODUCTION ASSET LEDGER — logical IDs only, not files supplied. Create or acquire authorized assets if tools allow; otherwise retain existing visuals and report limits. For each model (luma, velo, tera, nova, aero):
+  vehicle.hero — existing improved transparent car render or verified model
+  vehicle.body.off / vehicle.body.on — aligned front render pair or real lamp material/mesh state
+  vehicle.contacts / vehicle.lamps — measured calibration metadata
+  environment.poster — optimized portrait/wide photographic scene
+  environment.sky / distant / mid / foliage — actual layered plates or verified scene geometry
+  environment.loop (optional) — seamless muted pre-rendered motion if supported
+  environment.foreground (optional) — sparse transparent real-texture leaf/petal/sand sprites
+Use actual asset names and imports from project; no placeholder runtime paths, no references copied into production. Verify rights before release. If only static imagery is available, describe the actual 2.5D result accurately.
+
+END OF AUTHORITATIVE UPGRADE PROMPT
